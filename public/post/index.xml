@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Hello Friend.</title>
+    <link>//localhost:1313/post/</link>
+    <description>Recent content in Posts on Hello Friend.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 22 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>whoami</title>
+      <link>//localhost:1313/post/about/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/post/about/</guid>
+      <description>&lt;h2 id=&#34;hello-im-adhitia-nugraha&#34;&gt;Hello, I&amp;rsquo;m Adhitia Nugraha&lt;/h2&gt;&#xA;&lt;p&gt;I am a software developer based in Indonesia, specializing in backend development and enterprise resource planning (ERP) systems.&lt;/p&gt;&#xA;&lt;p&gt;My professional focus is on building reliable, efficient software that solves real-world business problems. I have a particular passion for understanding how software operates at the fundamental level, which drives my continuous learning in systems programming.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;what-i-do&#34;&gt;What I Do&lt;/h2&gt;&#xA;&lt;h3 id=&#34;professional-development&#34;&gt;Professional Development&lt;/h3&gt;&#xA;&lt;p&gt;Currently, I work with &lt;strong&gt;Odoo 18&lt;/strong&gt;, developing custom modules to streamline business processes. My daily work involves:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

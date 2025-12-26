@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Showcase on Hello Friend.</title>
+    <link>//localhost:1313/tags/showcase/</link>
+    <description>Recent content in Showcase on Hello Friend.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 22 Dec 2025 11:10:14 +0700</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/showcase/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NHDA</title>
+      <link>//localhost:1313/nhd/</link>
+      <pubDate>Mon, 22 Dec 2025 11:10:14 +0700</pubDate>
+      <guid>//localhost:1313/nhd/</guid>
+      <description>&lt;h2 id=&#34;whats-nhda&#34;&gt;What&amp;rsquo;s NHDA?&lt;/h2&gt;&#xA;&lt;p&gt;NHDA stands for Nobody&amp;rsquo;s Hiring Devs Anymore, a series where i document my research, learning, and maybe some software development writeouts in my free time. Now you might think &amp;ldquo;Wow you have a lot of free time&amp;rdquo; I am indeed, because Nobody&amp;rsquo;s Hiring Devs Anymore.&lt;/p&gt;&#xA;&lt;p&gt;So enough dilly and dallying around, let&amp;rsquo;s begin.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

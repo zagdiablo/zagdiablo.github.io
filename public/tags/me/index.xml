@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Me on Hello Friend.</title>
+    <link>//localhost:1313/tags/me/</link>
+    <description>Recent content in Me on Hello Friend.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 22 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/me/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello Friend.</title>
+      <link>//localhost:1313/post/about/</link>
+      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/post/about/</guid>
+      <description>&lt;h2 id=&#34;the-short-version&#34;&gt;The Short Version&lt;/h2&gt;&#xA;&lt;p&gt;I am a software developer who prefers the command line to the canvas. I specialize in backend systems, currently working with &lt;strong&gt;Odoo (Python)&lt;/strong&gt; while diving deep into &lt;strong&gt;C&lt;/strong&gt; and &lt;strong&gt;Cybersecurity&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;I enjoy understanding how things work &amp;ldquo;under the hood.&amp;rdquo; I’m the type of person who is happier optimizing a database query or debugging a memory leak than centering a div.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;the-philosophy-systems-first&#34;&gt;The Philosophy: &amp;ldquo;Systems First&amp;rdquo;&lt;/h2&gt;&#xA;&lt;p&gt;My approach to code is the same as my approach to life: &lt;strong&gt;build for stability and resilience.&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
